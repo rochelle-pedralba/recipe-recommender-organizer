@@ -1,0 +1,47 @@
+@import "tailwindcss";
+/* SIGN UP CONTAINER */
+
+.signup-container {
+    @apply flex flex-col justify-center items-center
+}
+
+.signup-message {
+    @apply fixed top-30 z-50 px-[20px] py-[10px] bg-[B9B28A] rounded-sm text-[#504B38]
+}
+
+.signup-form {
+    @apply flex flex-row justify-center items-center
+}
+
+.signup-form {
+    @apply flex flex-col w-[500px] h-[calc(100vh-150px)] bg-[#DFD0B8] shadow-[-20px_20px_0_#CABAA2]
+    justify-center items-center rounded-[20px] text-[20px] mt-[20px]
+}
+
+.signup-form > h1 {
+    @apply text-[25px] font-semibold text-[#504B38]
+}
+
+.signup-form > button {
+    @apply bg-[#F3E9DC] w-[250px] h-[40px] rounded-full mt-[20px] mb-[20px] text-[#504B38]
+}
+
+.signup-form > p {
+    @apply font-light text-[20px]
+}
+
+.signup-form > p > button {
+    @apply underline text-[#4A9782]
+}
+
+.subcontainer > label {
+    @apply text-[18px]
+}
+
+.password-hint {
+    @apply text-[15px] w-auto bg-[#FFA2A2] text-[#A31D1D] p-[5px] rounded-sm px-[10px] fixed top-[480px] left-[440px] ml-[-100px]
+}
+
+.retype-hint { 
+    @apply text-[15px] text-[#A31D1D] self-start pl-[50px] mb-[-10px];
+}

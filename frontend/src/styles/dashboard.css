@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+.dashboard {
+    @apply flex justify-start items-start z-0
+}
+
+.welcome-message {
+    @apply text-center ml-[400px] mt-[200px] text-2xl text-[#504B38] ;
+}

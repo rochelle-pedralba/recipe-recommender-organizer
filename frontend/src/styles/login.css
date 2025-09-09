@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@theme {
+    --font-lexend: 'Lexend', 'sans-serif';
+    --font-signika: 'Signika';
+}
+
+* {
+    @apply font-lexend
+}
+
+.login-container { 
+    @apply flex flex-row justify-center; 
+}
+
+/* LOGIN FORM */
+.login-container > form {
+     @apply flex flex-col justify-center items-center w-[650px] text-[#504B38]
+      mt-[40px] mr-[100px] ml-[-40px] 
+    } 
+
+.login-container > form > button { 
+    @apply text-[20px] mt-[50px] w-[200px] h-[40px] bg-[#DFD0B8] 
+    border-[3px] border-[#B9B28A] rounded-full hover:bg-[#B9B28A]
+    duration-300
+} 
+
+.login-container > form > h1 {
+    @apply text-[40px] font-bold mb-[10px] 
+    } 
+    
+.subcontainer { 
+    @apply flex flex-col w-[400px] mt-[20px] 
+} 
+
+.subcontainer > label {
+    @apply ml-[5px] text-[20px] text-[#504B38] font-semibold mb-[5px] 
+} 
+
+.subcontainer > input { 
+    @apply h-[45px] border-[#B9B28A] border-[3px] rounded-full pl-[20px] 
+} 
+
+.subcontainer > input:focus { 
+    @apply outline-none 
+} 
+
+/* SIGN UP REDIR */ 
+.login-container > section { 
+    @apply flex flex-col justify-center items-center 
+    w-[400px] h-[500px] bg-[DFD0B8] shadow-[-20px_20px_0_#CABAA2] 
+    rounded-[30px] mt-[50px] text-[#504B38] 
+} 
+    
+.login-container > section > h1 { 
+    @apply text-[32px] font-semibold mb-[10px] 
+} 
+
+.login-container > section > p { 
+    @apply text-[20px] 
+} 
+
+.login-container > section > button { 
+    @apply text-[20px] bg-[#F3E9DC] duration-300
+    border-[#B9B28A] border-[3px] w-[200px] 
+    h-[40px] rounded-full mt-[50px]  hover:bg-[#B9B28A]
+}
+
+.login-status-message {
+    @apply fixed top-20 z-50 w-[250px] bg-white text-center p-[10px] rounded-[5px]
+    text-[#504B38]
+}

@@ -1,0 +1,22 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/recipe_db
+    username: postgres
+    password: 112002
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+    database: postgresql
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+
+jwt:
+  secret: 5md3TbS2dcJHs/KLVs1gDIGwXvU2o7Me1nt7mtkPB2E=
+
+gemini:
+  api:
+    key: AIzaSyDwdAm6Tpn4Qm1JsUifu1K9HGdMdzabZEs

@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+.suggested-recipe-title {
+    @apply flex flex-row justify-start items-start text-[25px] mt-[50px] text-[#504b38] w-[100vh]
+    ml-[20px]
+}
+
+.suggested-recipe-container > button {
+    @apply flex flex-row justify-end mr-[20px]
+}
+
+.suggested-recipe-container > button > img {
+    @apply w-[25px]
+}
+
+.suggested-recipe-container > h3 {
+    @apply text-[#504b38] mb-[10px] text-center text-[22px]
+}
+
+.suggested-recipe-container > p {
+    @apply text-[#504b38] mb-[15px]
+}
+
+.suggested-recipe-container > ul {
+    @apply mb-[20px]
+}
+
+.save-recipe-container {
+    @apply flex justify-center items-center
+}
+
+.save-recipe-container > button {
+    @apply bg-[#4A9782] text-[#FAF7F3] mt-[30px] w-[50%] p-[10px] rounded-md
+}
+
+.generating-recipe {
+    @apply text-2xl mt-[40px] text-[504B38]
+}
+

@@ -1,0 +1,88 @@
+@import "tailwindcss";
+@config "../../tailwind.config.js";
+
+/* RECIPE SECTION */
+
+.recipe-container-view {
+    @apply flex flex-col flex-1 justify-center items-center pb-[30px]
+}
+
+.edit-recipe-container {
+    @apply flex justify-end mt-[-20px] mb-[-60px]
+}
+
+.edit-recipe-container > button {
+    @apply cursor-pointer inline-flex items-center justify-center z-50
+}
+
+.edit-recipe-container > img {
+    @apply pointer-events-none block
+}
+
+.button-container {
+    @apply flex flex-row mt-[50px] justify-between w-[100vh]
+}
+
+.generate-ai-button {
+    @apply bg-[#4A9782] text-[#F2EDD1] px-[20px] py-[10px] rounded-md
+    hover:bg-[#B9B28A] hover:text-[#4A9782] transition-[0.2s]
+}
+
+.generate-ai-error {
+    @apply absolute bg-red-100
+    text-red-700 px-2 py-1 rounded mt-[60px] w-[300px]
+}
+
+.save-recipe {
+    @apply bg-[#4A9782] rounded-md p-[10px] hover:bg-[#63A08F] transition duration-300 text-[#FAF7F3]
+}
+
+.clear-recipe {
+    @apply bg-white rounded-md p-[10px] ml-[30px] hover:bg-[#B9B28A] transition duration-200 hover:text-[#FAF7F3]
+}
+
+.recipe-container-view > section {
+    @apply flex flex-1 flex-col w-[100vh] mt-[50px]
+    justify-center bg-white px-[20px] py-[40px] border-[#B9B28A] border-[3px]
+    rounded-[20px] p-[10px] shadow-[3px_4px_15px_rgba(0,0,0,0.25)]
+}
+
+.recipe-container-view > section > div > h1 {
+    @apply text-[#504B38] text-[22px] text-center mt-[-8px]
+}
+
+.recipe-container-view > section > h1 {
+    @apply text-[#504B38] text-[22px] text-center mt-[10px]
+}
+
+.recipe-container-view > section > input {
+    @apply text-[#504B38] text-[22px] text-center mt-[10px] border-b border-gray-400 text-2xl font-bold outline-none
+}
+
+.recipe-container-view > section > ul > textarea {
+    @apply text-[#504B38] border-gray-400 outline-none resize-none w-[500px] mt-[10px] ml-[40px]
+}
+
+.recipe-container-view > section > ol > textarea {
+    @apply text-[#504B38] mt-[6px] border-gray-400 outline-none resize-none h-[120px] w-[100%]
+}
+
+.recipe-container-view > section > h2 {
+    @apply text-[#504b38] mt-[20px] mb-[10px] font-bold
+}
+
+.recipe-container-view > section > ul {
+    @apply w-[500px]
+}
+
+.recipe-container-view > section > ol {
+    @apply ml-[30px]
+}
+
+.recipe-container-view > section > ul > li {
+    @apply ml-[40px] p-0 list-outside list-disc
+}
+
+.recipe-container-view > section > ol > li {
+    @apply list-decimal list-outside text-justify pr-[20px]
+}

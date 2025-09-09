@@ -1,0 +1,67 @@
+@import url("https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&family=Signika+Negative:wght@300..700&display=swap");
+
+@import url("./login.css");
+@import url("./ai-recipe.css");
+@import url("./dashboard.css");
+@import url("./index.css");
+@import url("./login.css");
+@import url("./sidebar.css");
+@import url("./signup.css");
+@import url("./view-recipe.css");
+
+@import "tailwindcss";
+
+@theme {
+    --font-lexend: 'Lexend', 'sans-serif';
+    --font-signika: 'Signika Negative';
+}
+
+* {
+    @apply m-0 p-0 font-lexend;
+}
+
+.main-screen {
+    @apply flex flex-col;
+}
+
+.public-header {
+    @apply flex flex-row h-[90px] bg-[#4A9782] items-center sticky
+    shadow-[0_4px_21.3px_rgba(0,0,0,0.39)] z-50 top-0 left-0
+}
+
+.public-header > img {
+    @apply w-[65px] ml-[10px]
+}
+
+.public-header > h1 {
+    @apply font-signika text-[#F2EDD1] text-[40px] tracking-[3px] ml-[5px]
+}
+
+.private-header {
+    @apply flex flex-row h-[90px] bg-[#4A9782] justify-between items-center sticky
+    shadow-[0_4px_21.3px_rgba(0,0,0,0.39)] z-50 top-0 left-0
+}
+
+.logo {
+    @apply w-[65px] ml-[10px]
+}
+
+.private-header > div {
+    @apply flex flex-1 items-center
+}
+
+.private-header > h1 {
+    @apply mr-[15px] text-[#F2EDD1] font-signika text-2xl
+}
+
+.private-header > div > h1 {
+    @apply font-signika text-[#F2EDD1] text-[40px] tracking-[3px] ml-[5px]
+}
+
+.logout {
+    @apply w-[30px] mr-[30px]
+}
+
+body {
+    @apply bg-[#F3E9DC]
+}

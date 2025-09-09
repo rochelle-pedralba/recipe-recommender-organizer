@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+/* SIDEBAR */
+
+.sidebar {
+    @apply flex flex-col w-[300px] bg-[#DFD0B8] h-[calc(100vh-90px)]
+    transition-all duration-[0.3s] ease-in-out sticky z-40 top-[90px] left-0
+}
+
+.sidebar-toggle-section {
+    @apply flex flex-row justify-end items-center mr-[10px] mt-[10px]
+}
+
+.create-recipe-container {
+    @apply flex flex-row items-center mt-[60px] fixed
+}
+
+.sidebar-create-recipe {
+    @apply flex flex-row items-center pl-[20px] py-[8px] text-[#393E46]
+    hover:bg-[#F3E9DC] w-[300px] transition duration-[0.3s]
+}
+
+.create-recipe-label {
+    @apply ml-[10px] items-center text-center
+}
+
+.sidebar > h1 {
+    @apply text-center mt-[20px] text-[#4A9782] text-[20px] transition-opacity duration-300 ease-in-out
+    overflow-hidden
+}
+
+.sidebar > ul {
+    @apply mt-[10px] text-[#393E46] transition-opacity duration-300 ease-in-out
+}
+
+.sidebar > ul > li {
+    @apply flex flex-1 justify-between items-center hover:bg-[#F3E9DC] transition duration-[0.3s]
+}
+
+.sidebar h1 {
+    @apply mt-[90px]
+}
+
+.sidebar h1,
+.sidebar .sidebar-create-recipe span,
+.sidebar ul,
+.sidebar ul li {
+  @apply transition-all duration-[1s];
+}
+
+.view-recipe {
+    @apply w-[100%] text-left pl-[20px] py-[8px]
+}
+
+.delete-recipe {
+    @apply mr-[20px]
+}
+
+/* SIDEBAR HIDDEN */
+ 
+.sidebar.collapsed, .sidebar.collapsed .sidebar-toggle-section, .sidebar.collapsed .sidebar-create-recipe  {
+    @apply w-[60px] flex flex-col
+}
+
+.sidebar.collapsed .sidebar-create-recipe span {
+    @apply fixed 
+}
+
+.sidebar.collapsed .sidebar-toggle-section {
+    @apply flex flex-row justify-center
+}
+
+.sidebar.collapsed .sidebar-create-recipe {
+    @apply flex flex-row justify-center p-[10px]
+}
+
+.sidebar.collapsed h1,
+.sidebar.collapsed .sidebar-create-recipe span,
+.sidebar.collapsed ul,
+.sidebar.collapsed ul li {
+  @apply opacity-0;
+}
