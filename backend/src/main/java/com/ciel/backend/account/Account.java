@@ -30,6 +30,7 @@ public class Account {
             cascade = {CascadeType.ALL}
     )
     private AccountProfile accountProfile;
+
     @OneToMany(
             mappedBy = "account",
             cascade = {CascadeType.ALL}

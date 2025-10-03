@@ -19,17 +19,23 @@ public class Recipe {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Integer id;
+
     private String title;
+
     @Column(columnDefinition = "json") //
     @Convert(converter = RecipeConverter.class)
     private List<String> ingredients;
+
     @Column(columnDefinition = "json") //
     @Convert(converter = RecipeConverter.class)
     private List<String> procedure;
+
     @CreatedDate
     private LocalDateTime createdAt;
+
     @LastModifiedDate
     private LocalDateTime updatedAt;
+
     @ManyToOne
     @JoinColumn(
             name = "account_id"
